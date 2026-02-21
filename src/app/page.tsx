@@ -6,14 +6,14 @@ export default function Home() {
   const router = useRouter()
 
   return (
-    <main className="flex flex-col items-center justify-center min-h-screen bg-gray-100 p-4">
-      <h1 className="text-4xl font-bold mb-6">Reverse Career Simulator</h1>
-      <p className="mb-4">Select your grade to start:</p>
+   <main className="flex flex-col items-center justify-center min-h-screen bg-gray-50 p-6">
+      <h1 className="text-5xl font-extrabold mb-8 text-gray-900">Career Atlas</h1>
+      <p className="mb-6 text-gray-700 text-lg">Select your grade to start:</p>
       <div className="flex gap-4">
         {[7, 8, 9].map((grade) => (
           <button
             key={grade}
-            className="p-4 bg-blue-500 text-white rounded hover:bg-blue-600"
+            className="px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg shadow hover:bg-blue-700 transition"
             onClick={() => router.push(`/career?grade=${grade}`)}
           >
             Grade {grade}

@@ -13,7 +13,7 @@ export default function QuestionCard({ question, onAnswer }: QuestionCardProps) 
         {question.options.map((opt) => (
           <button
             key={opt}
-            className="p-2 bg-blue-500 text-white rounded hover:bg-blue-600"
+            className="w-full p-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 font-medium transition"
             onClick={() => onAnswer(opt === question.answer)}
           >
             {opt}
